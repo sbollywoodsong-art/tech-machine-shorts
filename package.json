@@ -1,0 +1,21 @@
+{
+  "name": "tech-machine-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare-assets": "node scripts/prepare.mjs",
+    "render:test": "npm run prepare-assets && remotion render src/index.ts Short out/test.mp4 --scale=0.5 --crf=28",
+    "render:full": "npm run prepare-assets && remotion render src/index.ts Short out/final.mp4 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.3"
+  }
+}
